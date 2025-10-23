@@ -1,0 +1,2 @@
+# Ai-Hypnosis
+ai hypno
